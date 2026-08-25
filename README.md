@@ -12,6 +12,12 @@ python reportgen.py 1 2 3 4 5
 
 Prints the count, total, and average of the given numbers.
 
+```
+python reportgen.py 1 2 3 4 5 --export
+```
+
+Prints the count, total, and average of the given numbers. If `--export` is included, exports the numbers to CSV format.
+
 ## Development
 
 ```bash
